@@ -1,12 +1,12 @@
 cask "preview-pro-max" do
-  version "0.3.2"
+  version "0.4.0"
 
   on_sequoia :or_older do
-    sha256 "2d68eaa0f42a683bd4d145b7bfbaf125a374bfc8d9ad2cacc0b6ed52aa852114"
+    sha256 "4d8cddf7ff20c0b0b6dd075be141f9a87a2e26ce9bfc7c12e6cd2d0238ee2373"
     url "https://github.com/monoterne/PreviewProMax/releases/download/v#{version}/PreviewProMax-mac-legacy.app.zip"
   end
   on_tahoe :or_newer do
-    sha256 "076834d9d072bfde4686b140a56b4257eb00d66e8bc6ec737a18b4b467ce2a0d"
+    sha256 "4902bb3d968a3f1fb8e520e7f37718e26440ffe398ad8e522ed2cb672dfca0f8"
     url "https://github.com/monoterne/PreviewProMax/releases/download/v#{version}/PreviewProMax-mac-adaptive.app.zip"
   end
 
